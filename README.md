@@ -1,5 +1,7 @@
 # Imaedge
 
+> **Status (December 2026):** The hosted instance at `imaedge.org` has been taken offline. The gallery workflow moved into [Texttile](https://www.texttile.blog/). This repository stays public if you want to self-host imaedge.
+
 ## Why this exists
 
 Because we now live in times where you can build a solution faster than you can spend time being annoyed about the problem, I built imaedge.
@@ -17,6 +19,8 @@ imaedge is open source under the [MIT License](LICENSE), in case you want to hos
 If you ever want to collect original photos together, without accounts, without compression, without constant syncing, and without a lot of fuss: that is what this is built for.
 
 ## Warum es das gibt
+
+> **Status (Dezember 2026):** Die gehostete Instanz unter `imaedge.org` wurde abgeschaltet. Die Galerie-Idee lebt in [Texttile](https://www.texttile.blog/) weiter. Das Repository bleibt öffentlich, falls ihr imaedge selbst hosten wollt.
 
 Weil wir inzwischen in Zeiten leben, in denen man schneller eine Lösung gebaut hat, als man sich lange über das Problem aufregt, habe ich imaedge gebaut.
 
